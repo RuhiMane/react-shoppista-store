@@ -30,6 +30,6 @@ State Management with Redux: Efficiently manage application state (e.g., cart co
 
 ## Contact
 
-  LinkedIn: [https://www.linkedin.com/in/rohini-mane-042613335](https://www.linkedin.com/in/rohini-mane-042613335)
+  LinkedIn: [https://www.linkedin.com/in/ruhi-mane-042613335/)
   
   Email: rohinimane7844@gmail.com
